@@ -8,4 +8,5 @@ String failureMessage(Failure f) => switch (f) {
   NotFoundFailure() => FailureMessages.notFound,
   ServerFailure() => FailureMessages.server,
   UnknownFailure() => FailureMessages.unknown,
+  InvalidCredentialsFailure() => FailureMessages.invalidCredentials,
 };

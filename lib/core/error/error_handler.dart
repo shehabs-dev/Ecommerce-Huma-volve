@@ -40,6 +40,8 @@ class ErrorHandler {
         return UnauthorizedFailure();
       case 404:
         return NotFoundFailure();
+      case 400:
+        return InvalidCredentialsFailure();
       default:
         return ServerFailure(statusCode: code);
     }

@@ -101,9 +101,9 @@ class UserProfile {
 }
 
 final dummyUser = UserProfile(
-  name: 'John Doe',
-  email: 'john.doe@example.com',
-  profilePictureUrl: 'https://picsum.photos/seed/user/150/150',
+  name: 'Shehab Saber',
+  email: 'shehab.saber.dev@gmail.com',
+  profilePictureUrl: 'assets/images/avatar.png',
 );
 
 final dummyCategories = [

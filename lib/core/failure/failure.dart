@@ -10,6 +10,8 @@ class NotFoundFailure extends Failure {}
 
 class UnknownFailure extends Failure {}
 
+class InvalidCredentialsFailure extends Failure {}
+
 class ServerFailure extends Failure {
   final int? statusCode;
 

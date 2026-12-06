@@ -43,9 +43,7 @@ class ProfileView extends StatelessWidget {
                     ),
                     child: CircleAvatar(
                       radius: 56,
-                      backgroundImage: NetworkImage(
-                        dummyUser.profilePictureUrl,
-                      ),
+                      backgroundImage: AssetImage(dummyUser.profilePictureUrl),
                     ),
                   ),
                   Container(

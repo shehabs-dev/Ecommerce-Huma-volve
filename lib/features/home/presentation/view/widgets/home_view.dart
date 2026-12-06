@@ -79,7 +79,7 @@ class _HomeViewState extends State<HomeView> {
                         ),
                         CircleAvatar(
                           radius: 24,
-                          backgroundImage: NetworkImage(
+                          backgroundImage: AssetImage(
                             dummyUser.profilePictureUrl,
                           ),
                         ),

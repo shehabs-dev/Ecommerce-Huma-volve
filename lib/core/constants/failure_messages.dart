@@ -7,4 +7,5 @@ class FailureMessages {
   static const notFound = 'Not found';
   static const server = 'Server error';
   static const unknown = 'Something went wrong';
+  static const invalidCredentials = 'Invalid email or password';
 }
